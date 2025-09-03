@@ -1,0 +1,10 @@
+INSERT INTO user (name, role, email, password) VALUES ('Juan Pérez', 'admin', 'juan.perez@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('María García', 'coordinador', 'maria.garcia@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Carlos López', 'coordinador', 'carlos.lopez@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Ana Muñoz', 'atencion_cliente', 'ana.muñoz@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Pedro Rojas', 'tecnico', 'pedro.rojas@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Marta Sánchez', 'gestion_cliente', 'marta.sanchez@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Luis García', 'tecnico', 'luis.garcia@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Elena Martínez', 'atencion_cliente', 'elena.martinez@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Jorge Rodríguez', 'tecnico', 'jorge.rodriguez@example.com', '123456');
+INSERT INTO user (name, role, email, password) VALUES ('Elio Gonzalez', 'gestion_cliente', 'elio.gonzalez@example.com', '123456');
