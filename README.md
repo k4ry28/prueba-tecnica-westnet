@@ -103,4 +103,8 @@ El archivo se encuentra en la carpeta `postman/API_Prueba_Tecnica_Westnet.postma
 
 Si se encuentra algun error en el codigo, por favor avisar.
 
+## 📝 Notas
+
+Todos los datos de la base de datos son ficticios, solo se debe usar para pruebas.
+
 ## 🍀 Exitos!! 
